@@ -1,0 +1,1 @@
+cl /O2 /EHcs /I inc jvm.cpp lib\libcpmt.lib lib\uuid.lib lib\libcmt.lib lib\oldnames.lib lib\kernel32.lib lib\libvcruntime.lib lib\libucrt.lib lite.res /Fe:bin\jvm.exe

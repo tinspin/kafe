@@ -1,0 +1,1 @@
+g++ jvm.cpp -o bin/jvm
